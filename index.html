@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memory Match Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🧠 Memory Match</h1>
+    <p class="subtitle">Find all the matching pairs!</p>
+
+    <div class="stats">
+      <div class="stat">Moves: <span id="moves">0</span></div>
+      <div class="stat">Time: <span id="timer">0</span>s</div>
+      <div class="stat">Pairs found: <span id="pairsFound">0</span>/8</div>
+    </div>
+
+    <div class="board" id="board"></div>
+
+    <button id="restartBtn">🔄 Restart Game</button>
+
+    <div id="winMessage" class="win-message hidden">
+      <h2>🎉 You won!</h2>
+      <p id="winStats"></p>
+      <button id="playAgainBtn">Play Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
